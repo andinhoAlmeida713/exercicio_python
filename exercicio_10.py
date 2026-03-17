@@ -1,0 +1,1 @@
+# 10. Faça um algoritmo que receba dois números e exiba a soma de seus quadrados (a² + b²).
